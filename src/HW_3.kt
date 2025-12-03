@@ -1,8 +1,8 @@
 fun main(){
-    /*while(true) {
+    while(true){
         calculator()
-    }*/
-    arrays()
+}
+    /*arrays()*/
 }
 
 fun calculator() {
@@ -17,8 +17,8 @@ fun calculator() {
         }
 
         val parts = exp.split(operator)
-        if (parts.size != 2) {
-            println("Ты точно умеешь пользоваться калькулятором?! Такого оператора нет в Котлине")
+        if (parts.size < 2 || parts.size > 2) {
+            println("Такое не считаю")
             return
         }
 
